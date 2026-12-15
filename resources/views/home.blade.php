@@ -3,6 +3,12 @@
 @section('title', 'Beranda')
 
 @section('content')
+@if ($suhu !== null)
+    <div class="alert alert-info mb-0 rounded-0 border-0 border-bottom text-center">
+        <i class="bi bi-cloud-sun me-1"></i>Cuaca Jakarta saat ini: {{ $suhu }} &deg;C
+    </div>
+@endif
+
 {{-- Hero --}}
 <section class="hero py-5">
     <div class="container py-4 py-lg-5 position-relative" style="z-index:1">
