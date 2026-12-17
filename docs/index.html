@@ -154,7 +154,6 @@
                 <li class="nav-item"><a class="nav-link active" href="#top">Beranda</a></li>
                 <li class="nav-item"><a class="nav-link" href="#katalog">Produk</a></li>
                 <li class="nav-item"><a class="nav-link" href="#pesan">Form Pesanan</a></li>
-                <li class="nav-item"><a class="nav-link" href="#api">REST API</a></li>
             </ul>
             <div class="d-flex align-items-center gap-2">
                 <button type="button" class="btn btn-outline-secondary rounded-3" data-theme-toggle aria-label="Ganti tema">
@@ -192,20 +191,10 @@
                     <div class="row g-4">
                         <div class="col-6"><div class="hero-stat"><strong>12</strong>produk tersedia</div></div>
                         <div class="col-6"><div class="hero-stat"><strong>4</strong>kategori</div></div>
-                        <div class="col-6"><div class="hero-stat"><strong>5</strong>endpoint REST API</div></div>
-                        <div class="col-6"><div class="hero-stat"><strong>2</strong>API pihak ketiga</div></div>
+                        <div class="col-6"><div class="hero-stat"><strong>4</strong>produk unggulan</div></div>
+                        <div class="col-6"><div class="hero-stat"><strong>100%</strong>data fiktif</div></div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Catatan Hosting Statis -->
-    <section class="container pt-4">
-        <div class="alert alert-secondary border-0 rounded-4 d-flex align-items-start gap-3 mb-0">
-            <i class="bi bi-info-circle-fill fs-5 text-brand mt-1"></i>
-            <div class="small">
-                <strong>Catatan GitHub Pages:</strong> GitHub Pages hanya menjalankan berkas statis (HTML/CSS/JS). Banner cuaca (Open-Meteo) dan Form Pesanan (API Wilayah Indonesia) di bawah berjalan <em>live</em>, sedangkan Panel Admin (Login, CRUD, Middleware) dan endpoint <code>/api/products</code> berbasis PHP Laravel 13 + MySQL dijalankan secara lokal lewat <code>php artisan serve</code>.
             </div>
         </div>
     </section>
@@ -228,9 +217,9 @@
     </section>
 
     <!-- Form Pesanan (Live API Wilayah Indonesia) -->
-    <section id="pesan" class="container py-4">
+    <section id="pesan" class="container py-5">
         <div class="mb-4">
-            <p class="text-brand fw-semibold mb-1">Unit 1 • API Wilayah Indonesia (Live)</p>
+            <p class="text-brand fw-semibold mb-1">Pengiriman • API Wilayah Indonesia</p>
             <h2 class="section-title mb-0">Form Pesanan Souvenir</h2>
         </div>
 
@@ -258,46 +247,6 @@
                         </select>
                     </div>
                 </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ringkasan REST API Produk -->
-    <section id="api" class="container py-5">
-        <div class="mb-4">
-            <p class="text-brand fw-semibold mb-1">Unit 2 &amp; 3 • Laravel Sanctum + Eloquent</p>
-            <h2 class="section-title mb-0">Endpoint REST API Produk</h2>
-        </div>
-
-        <div class="card card-soft">
-            <div class="card-body p-4">
-                <div class="table-responsive">
-                    <table class="table table-hover align-middle mb-3">
-                        <thead>
-                            <tr>
-                                <th>Method</th>
-                                <th>Endpoint</th>
-                                <th>Status</th>
-                                <th>Keterangan</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td><span class="badge text-bg-success">GET</span></td><td><code>/api/products</code></td><td>200</td><td>Daftar produk (mendukung pencarian <code>?search=kaos</code>)</td></tr>
-                            <tr><td><span class="badge text-bg-primary">POST</span></td><td><code>/api/products</code></td><td>201 / 422</td><td>Tambah produk baru dengan validasi input</td></tr>
-                            <tr><td><span class="badge text-bg-success">GET</span></td><td><code>/api/products/{product}</code></td><td>200 / 404</td><td>Detail satu produk dalam format JSON</td></tr>
-                            <tr><td><span class="badge text-bg-warning">PUT</span></td><td><code>/api/products/{product}</code></td><td>200 / 422</td><td>Ubah sebagian atau seluruh data produk</td></tr>
-                            <tr><td><span class="badge text-bg-danger">DELETE</span></td><td><code>/api/products/{product}</code></td><td>204 / 404</td><td>Hapus produk tanpa isi body</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="d-flex flex-wrap gap-2">
-                    <a href="https://github.com/j12k14a/merch-kampus/blob/main/souvenirparmad-api.postman_collection.json" target="_blank" rel="noopener" class="btn btn-brand">
-                        <i class="bi bi-filetype-json me-1"></i>Lihat Postman Collection
-                    </a>
-                    <a href="https://github.com/j12k14a/merch-kampus" target="_blank" rel="noopener" class="btn btn-outline-brand">
-                        <i class="bi bi-code-slash me-1"></i>Kode Sumber Laravel
-                    </a>
-                </div>
             </div>
         </div>
     </section>
@@ -335,7 +284,6 @@
                 <ul class="list-unstyled mb-0">
                     <li><a href="#katalog">Katalog produk</a></li>
                     <li><a href="#pesan">Form pesanan</a></li>
-                    <li><a href="#api">Dokumentasi REST API</a></li>
                 </ul>
             </div>
             <div class="col-6 col-md-4">
@@ -487,7 +435,7 @@
         .catch(function () {});
 
     // 4. Form Pesanan Provinsi -> Kota Live (API Wilayah Indonesia)
-    var BASE_WILAYAH = 'https://emsifa.github.io/api-wilayah-indonesia/api';
+    var BASE_WILAYAH = 'https://www.emsifa.com/api-wilayah-indonesia/api';
     var provSelect = document.getElementById('provinsi');
     var kotaSelect = document.getElementById('kota');
 
